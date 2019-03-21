@@ -6,7 +6,7 @@ curl https://bootstrap.pypa.io/get-pip.py -o get-pip.py
 ```
 
 ```
-sudo -E -H python3 get-pip.pyCollecting pip
+sudo -E -H python get-pip.pyCollecting pip
   Downloading https://files.pythonhosted.org/packages/d8/f3/413bab4ff08e1fc4828dfc59996d721917df8e8583ea85385d51125dceff/pip-19.0.3-py2.py3-none-any.whl (1.4MB)
     100% |████████████████████████████████| 1.4MB 3.7MB/s 
 Collecting setuptools
@@ -19,7 +19,7 @@ Successfully installed pip-19.0.3 setuptools-40.8.0 wheel-0.33.1
 ```
 
 ```
-sudo -H -E pip3 install catkin_tools
+sudo -H -E pip install catkin_tools
 Collecting catkin_tools
   Downloading https://files.pythonhosted.org/packages/f0/d5/9d10957855b7b693edadee37ceeeb85f6df3a2b807970e4d0034a3870cc1/catkin_tools-0.4.4.tar.gz (343kB)
     100% |████████████████████████████████| 348kB 3.3MB/s 
